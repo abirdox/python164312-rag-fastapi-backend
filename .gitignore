@@ -5,4 +5,4 @@ __pycache__/
 
 # Ignore other typical files
 *.log
-*.env
+.env
