@@ -91,3 +91,12 @@ For open source projects, say how it is licensed.
 
 ## Project status
 If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+
+
+## APPLICATION STRUCTURE BASE
+1. MODULE BASED DIRECTORY
+2. UNICORN
+3. SCHEMA BASED REQUEST PARAM
+4. ORM AND ORM MODEL DEFINATION
+5. API ROUTE
+6. DB OPERATION (POSTGRESQL)
